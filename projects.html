@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="fa">
+<head>
+    <title>ابنیه راهبرد ساخت - پروژه‌های انجام‌شده</title>
+    
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800&amp;family=Inter:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+    tailwind.config = {
+        darkMode: "class",
+        theme: {
+            extend: {
+                "colors": {
+                    "surface-container-highest": "#dae3f1",
+                    "surface-tint": "#00658e",
+                    "primary-fixed": "#c7e7ff",
+                    "on-error": "#ffffff",
+                    "on-tertiary": "#ffffff",
+                    "outline": "#6e7881",
+                    "primary-container": "#2ba9e7",
+                    "secondary-fixed-dim": "#93ccff",
+                    "surface-container-high": "#e0e9f7",
+                    "on-tertiary-fixed": "#2a1700",
+                    "ink": "#17202A",
+                    "on-error-container": "#93000a",
+                    "secondary": "#006398",
+                    "on-tertiary-container": "#4e2f00",
+                    "background": "#f8f9ff",
+                    "on-primary-fixed": "#001e2e",
+                    "tertiary-container": "#da8f18",
+                    "primary": "#00658e",
+                    "line": "#DCE5EB",
+                    "surface-container": "#e5effd",
+                    "outline-variant": "#bec8d1",
+                    "on-surface": "#131c26",
+                    "muted": "#5C6873",
+                    "primary-fixed-dim": "#85cfff",
+                    "tertiary-fixed-dim": "#ffb95d",
+                    "surface-bright": "#f8f9ff",
+                    "on-secondary": "#ffffff",
+                    "white": "#FFFFFF",
+                    "surface-dim": "#d2dbe9",
+                    "on-secondary-fixed": "#001d32",
+                    "inverse-on-surface": "#e9f1ff",
+                    "on-tertiary-fixed-variant": "#653e00",
+                    "secondary-fixed": "#cde5ff",
+                    "inverse-primary": "#85cfff",
+                    "surface-container-low": "#eef4ff",
+                    "tertiary": "#855400",
+                    "on-background": "#131c26",
+                    "surface": "#F5F8FA",
+                    "surface-container-lowest": "#ffffff",
+                    "error-container": "#ffdad6",
+                    "surface-variant": "#dae3f1",
+                    "tertiary-fixed": "#ffddb7",
+                    "on-primary-container": "#003a54",
+                    "secondary-container": "#72bfff",
+                    "on-secondary-fixed-variant": "#004b74",
+                    "on-surface-variant": "#3e4850",
+                    "inverse-surface": "#28313c",
+                    "error": "#ba1a1a",
+                    "on-secondary-container": "#004d78",
+                    "on-primary": "#ffffff",
+                    "on-primary-fixed-variant": "#004c6c"
+                },
+                "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px",
+                    "2xl": "1rem"
+                },
+                "spacing": {
+                    "stack-lg": "32px",
+                    "max-width": "1180px",
+                    "margin-mobile": "20px",
+                    "gutter": "24px",
+                    "stack-sm": "8px",
+                    "stack-md": "16px",
+                    "margin-desktop": "40px"
+                },
+                "fontFamily": {
+                    "headline-h1-mobile": ["Vazirmatn"],
+                    "headline-h1": ["Vazirmatn"],
+                    "display-lg": ["Vazirmatn"],
+                    "label-md": ["Inter"],
+                    "body-md": ["Vazirmatn"],
+                    "headline-h2": ["Vazirmatn"],
+                    "body-lg": ["Vazirmatn"],
+                    "caption": ["Vazirmatn"]
+                },
+                "fontSize": {
+                    "headline-h1-mobile": ["28px", { "lineHeight": "42px", "fontWeight": "800" }],
+                    "headline-h1": ["32px", { "lineHeight": "48px", "fontWeight": "800" }],
+                    "display-lg": ["48px", { "lineHeight": "64px", "letterSpacing": "-0.02em", "fontWeight": "800" }],
+                    "label-md": ["14px", { "lineHeight": "20px", "fontWeight": "500" }],
+                    "body-md": ["16px", { "lineHeight": "28.8px", "fontWeight": "400" }],
+                    "headline-h2": ["24px", { "lineHeight": "36px", "fontWeight": "700" }],
+                    "body-lg": ["18px", { "lineHeight": "32px", "fontWeight": "400" }],
+                    "caption": ["12px", { "lineHeight": "18px", "fontWeight": "400" }]
+                }
+            }
+        }
+    }
+</script>
+
+    <style>
+        body { font-family: 'Vazirmatn', sans-serif; }
+        .font-inter { font-family: 'Inter', sans-serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .filter-btn.active {
+            background-color: #00658e;
+            color: #ffffff;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background antialiased min-h-screen flex flex-col pt-20">
+    
+<header class="bg-white border-b border-line sticky top-0 w-full z-50">
+    <div class="flex flex-row-reverse justify-between items-center px-margin-desktop max-w-max-width mx-auto h-20">
+        <!-- Brand / Logo -->
+        <a class="flex items-center gap-4 flex-row-reverse" href="index.html">
+            <img alt="لوگوی شرکت" class="h-12 object-contain" src="logo.svg"/>
+            <span class="text-headline-h2 font-headline-h2 text-ink">ابنیه راهبرد ساخت ایرانیان</span>
+        </a>
+        
+        <!-- Desktop Navigation -->
+        <nav class="hidden md:flex flex-row-reverse gap-8">
+            <a class="nav-link text-muted hover:text-primary transition-colors pb-1 font-body-md text-body-md" id="nav-index" href="index.html">صفحه اصلی</a>
+            <a class="nav-link text-muted hover:text-primary transition-colors pb-1 font-body-md text-body-md" id="nav-about" href="about.html">درباره ما</a>
+            <a class="nav-link text-muted hover:text-primary transition-colors pb-1 font-body-md text-body-md" id="nav-services" href="services.html">خدمات</a>
+            <a class="nav-link text-muted hover:text-primary transition-colors pb-1 font-body-md text-body-md" id="nav-systems" href="systems.html">سیستم‌ها</a>
+            <a class="nav-link text-muted hover:text-primary transition-colors pb-1 font-body-md text-body-md" id="nav-products" href="products.html">محصولات</a>
+            <a class="nav-link text-primary font-bold border-b-2 border-primary pb-1 font-body-md text-body-md" id="nav-projects" href="projects.html">پروژه‌ها</a>
+            <a class="nav-link text-muted hover:text-primary transition-colors pb-1 font-body-md text-body-md" id="nav-contact" href="contact.html">تماس با ما</a>
+        </nav>
+        
+        <!-- Actions & Hamburger -->
+        <div class="flex items-center gap-4 flex-row-reverse">
+            <!-- Desktop Phone Call -->
+            <a class="hidden lg:flex items-center gap-2 text-primary hover:text-primary-container transition-colors font-label-md text-label-md flex-row-reverse font-inter" dir="ltr" href="tel:02126702115">
+                <span class="material-symbols-outlined text-[20px]">phone</span>
+                <span>۰۲۱-۲۶۷۰۲۱۱۵</span>
+            </a>
+            <!-- Desktop Request Button -->
+            <a href="contact.html" class="hidden md:block bg-primary hover:bg-surface-tint text-white px-6 py-2 rounded-full font-label-md text-label-md transition-all duration-200 hover:scale-95 text-center">ثبت درخواست</a>
+            
+            <!-- Mobile Menu Toggle Button -->
+            <button id="mobile-menu-btn" class="md:hidden text-ink p-2 rounded-full hover:bg-surface-container transition-colors flex items-center justify-center" aria-label="منو">
+                <span class="material-symbols-outlined text-[28px]">menu</span>
+            </button>
+        </div>
+    </div>
+    
+    <!-- Mobile Menu Drawer (Overlay) -->
+    <div id="mobile-menu-drawer" class="hidden fixed inset-0 z-40 bg-black/40 backdrop-blur-sm transition-opacity duration-300 opacity-0">
+        <div class="absolute right-0 top-0 bottom-0 w-4/5 max-w-sm bg-white p-6 shadow-xl flex flex-col justify-between transform translate-x-full transition-transform duration-300">
+            <div>
+                <!-- Close & Title -->
+                <div class="flex justify-between items-center flex-row-reverse mb-8">
+                    <span class="text-headline-h2 font-headline-h2 text-ink">منو</span>
+                    <button id="mobile-menu-close" class="text-ink p-2 rounded-full hover:bg-surface-container transition-colors flex items-center justify-center">
+                        <span class="material-symbols-outlined text-[24px]">close</span>
+                    </button>
+                </div>
+                <!-- Links -->
+                <nav class="flex flex-col gap-4 text-right">
+                    <a class="block py-2 text-body-md font-body-md text-ink border-b border-line hover:text-primary transition-colors" href="index.html">صفحه اصلی</a>
+                    <a class="block py-2 text-body-md font-body-md text-ink border-b border-line hover:text-primary transition-colors" href="about.html">درباره ما</a>
+                    <a class="block py-2 text-body-md font-body-md text-ink border-b border-line hover:text-primary transition-colors" href="services.html">خدمات</a>
+                    <a class="block py-2 text-body-md font-body-md text-ink border-b border-line hover:text-primary transition-colors" href="systems.html">سیستم‌ها</a>
+                    <a class="block py-2 text-body-md font-body-md text-ink border-b border-line hover:text-primary transition-colors" href="products.html">محصولات</a>
+                    <a class="block py-2 text-body-md font-body-md text-ink border-b border-line hover:text-primary transition-colors font-bold text-primary" href="projects.html">پروژه‌ها</a>
+                    <a class="block py-2 text-body-md font-body-md text-ink border-b border-line hover:text-primary transition-colors" href="contact.html">تماس با ما</a>
+                </nav>
+            </div>
+            <!-- Mobile Actions -->
+            <div class="flex flex-col gap-4 mt-8">
+                <a class="flex items-center justify-center gap-2 text-primary bg-surface-container py-3 rounded-full font-label-md text-label-md font-inter" dir="ltr" href="tel:02126702115">
+                    <span class="material-symbols-outlined text-[20px]">phone</span>
+                    <span>۰۲۱-۲۶۷۰۲۱۱۵</span>
+                </a>
+                <a href="contact.html" class="bg-primary text-white py-3 rounded-full font-label-md text-label-md text-center block hover:bg-surface-tint transition-colors">ثبت درخواست</a>
+            </div>
+        </div>
+    </div>
+</header>
+
+    <main class="flex-grow max-w-max-width mx-auto px-margin-mobile md:px-margin-desktop py-stack-lg w-full">
+        
+<!-- Page Intro -->
+<section class="mb-stack-lg text-right">
+    <div class="flex items-center gap-2 text-primary font-label-md text-label-md mb-2">
+        <span class="h-[1px] w-6 bg-primary"></span>
+        <span>رزومه و نمونه‌کارها</span>
+    </div>
+    <h1 class="font-headline-h1 text-headline-h1 md:font-display-lg md:text-display-lg text-ink mb-4">پروژه‌های انجام‌شده</h1>
+    <p class="font-body-lg text-body-lg text-muted max-w-3xl leading-relaxed">
+        سوابق درخشان ابنیه راهبرد ساخت در اجرای بیش از ۵۰ پروژه شاخص ملی در زمینه‌های درمانی، دارویی، اداری، آموزشی، مسکونی و تجاری با رعایت استانداردهای فنی کی‌پلاس (+K).
+    </p>
+</section>
+
+<!-- Search and Filters Bar -->
+<section class="mb-stack-lg bg-white border border-line rounded-2xl p-4 md:p-6 shadow-sm flex flex-col lg:flex-row gap-4 items-center justify-between">
+    <!-- Search Input -->
+    <div class="relative w-full lg:w-80">
+        <span class="material-symbols-outlined absolute right-3.5 top-1/2 -translate-y-1/2 text-muted text-[20px]">search</span>
+        <input id="search-input" class="w-full bg-surface border border-line rounded-xl pr-10 pl-4 py-2.5 text-ink font-body-md text-sm focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-all" placeholder="جستجوی پروژه، کارفرما، نوع ساختار..." type="text"/>
+    </div>
+    
+    <!-- Filter Category Chips -->
+    <div class="flex flex-wrap gap-2 w-full lg:w-auto items-center">
+        <button class="filter-btn active bg-surface text-muted px-4 py-2 rounded-full font-label-md text-xs hover:bg-surface-variant transition-colors border border-transparent" data-cat="all">همه</button>
+        <button class="filter-btn bg-surface text-muted px-4 py-2 rounded-full font-label-md text-xs hover:bg-surface-variant transition-colors border border-transparent" data-cat="medical">درمانی و دارویی</button>
+        <button class="filter-btn bg-surface text-muted px-4 py-2 rounded-full font-label-md text-xs hover:bg-surface-variant transition-colors border border-transparent" data-cat="office">اداری</button>
+        <button class="filter-btn bg-surface text-muted px-4 py-2 rounded-full font-label-md text-xs hover:bg-surface-variant transition-colors border border-transparent" data-cat="educational">آموزشی و فرهنگی</button>
+        <button class="filter-btn bg-surface text-muted px-4 py-2 rounded-full font-label-md text-xs hover:bg-surface-variant transition-colors border border-transparent" data-cat="residential">مسکونی</button>
+        <button class="filter-btn bg-surface text-muted px-4 py-2 rounded-full font-label-md text-xs hover:bg-surface-variant transition-colors border border-transparent" data-cat="commercial">تجاری</button>
+        <button class="filter-btn bg-surface text-muted px-4 py-2 rounded-full font-label-md text-xs hover:bg-surface-variant transition-colors border border-transparent" data-cat="infrastructure">زیرساخت و حمل‌ونقل</button>
+    </div>
+
+    <!-- Active Count Badge -->
+    <div class="hidden xl:flex items-center gap-1.5 text-muted text-caption font-medium shrink-0 bg-surface px-3 py-1.5 rounded-full border border-line">
+        <span class="material-symbols-outlined text-[16px] text-primary">domain</span>
+        <span id="projects-count">۱۲ پروژه</span>
+    </div>
+</section>
+
+<!-- Projects Grid Container -->
+<section id="projects-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter">
+    <!-- Project Cards will be dynamically rendered here -->
+</section>
+
+<!-- Empty State Message -->
+<div id="no-results" class="hidden text-center py-16 bg-white border border-line rounded-2xl">
+    <span class="material-symbols-outlined text-muted text-[48px] mb-2">search_off</span>
+    <h3 class="font-headline-h2 text-ink text-xl mb-2">پروژه‌ای با این مشخصات یافت نشد</h3>
+    <p class="text-muted font-body-md text-sm">لطفاً عبارت جستجو یا دسته‌بندی انتخابی را تغییر دهید.</p>
+</div>
+
+    </main>
+    
+<footer class="bg-surface border-t border-line w-full pt-16 pb-8 bg-surface-container-low mt-auto">
+    <div class="max-w-max-width mx-auto px-margin-desktop grid grid-cols-1 md:grid-cols-12 gap-gutter text-right flex-row-reverse direction-rtl">
+        <!-- About Firm -->
+        <div class="md:col-span-6 flex flex-col gap-4 text-right">
+            <span class="text-headline-h2 font-headline-h2 text-primary">ابنیه راهبرد ساخت ایرانیان</span>
+            <p class="font-body-md text-body-md text-muted max-w-md">
+                عاملیت رسمی شرکت کی‌پلاس پارس (کناف سابق). تامین مصالح استاندارد، مهندسی فروش، و اجرای دقیق سیستم‌های ساخت‌وساز خشک و سقف کاذب.
+            </p>
+            <div class="mt-4 font-caption text-caption text-muted">
+                تمامی حقوق مادی و معنوی متعلق به شرکت ابنیه راهبرد ساخت ایرانیان است. ۱۴۰۵
+            </div>
+        </div>
+        
+        <!-- Quick Links -->
+        <div class="md:col-span-3 flex flex-col gap-4 text-right">
+            <h4 class="font-label-md text-label-md text-ink mb-2">دسترسی سریع</h4>
+            <div class="flex flex-col gap-2">
+                <a class="font-body-md text-body-md text-muted hover:underline hover:text-primary transition-colors" href="index.html">صفحه اصلی</a>
+                <a class="font-body-md text-body-md text-muted hover:underline hover:text-primary transition-colors" href="about.html">درباره ما</a>
+                <a class="font-body-md text-body-md text-muted hover:underline hover:text-primary transition-colors" href="services.html">خدمات</a>
+                <a class="font-body-md text-body-md text-muted hover:underline hover:text-primary transition-colors" href="systems.html">سیستم‌ها</a>
+                <a class="font-body-md text-body-md text-muted hover:underline hover:text-primary transition-colors" href="products.html">محصولات</a>
+                <a class="font-body-md text-body-md text-muted hover:underline hover:text-primary transition-colors" href="projects.html">پروژه‌ها</a>
+                <a class="font-body-md text-body-md text-muted hover:underline hover:text-primary transition-colors" href="contact.html">تماس با ما</a>
+            </div>
+        </div>
+        
+        <!-- Contact details -->
+        <div class="md:col-span-3 flex flex-col gap-4 text-right">
+            <h4 class="font-label-md text-label-md text-ink mb-2">تماس با ما</h4>
+            <div class="flex flex-col gap-3 font-body-md text-body-md text-muted">
+                <div class="flex items-start gap-2 flex-row-reverse">
+                    <span class="material-symbols-outlined text-[20px] text-primary">location_on</span>
+                    <span>تهران، خ سید خندان، خ ابوذر غفاری جنوبی، ساختمان س‍پهر، پلاک ۱۹، طبقه ۴، واحد ۱۱</span>
+                </div>
+                <div class="flex items-center gap-2 flex-row-reverse">
+                    <span class="material-symbols-outlined text-[20px] text-primary">phone</span>
+                    <a href="tel:02126702115" class="hover:text-primary transition-colors font-inter" dir="ltr">۰۲۱-۲۶۷۰۲۱۱۵</a>
+                </div>
+                <div class="flex items-center gap-2 flex-row-reverse">
+                    <span class="material-symbols-outlined text-[20px] text-primary">phone</span>
+                    <a href="tel:02126702114" class="hover:text-primary transition-colors font-inter" dir="ltr">۰۲۱-۲۶۷۰۲۱۱۴</a>
+                </div>
+                <div class="flex items-center gap-2 flex-row-reverse">
+                    <span class="material-symbols-outlined text-[20px] text-primary">mail</span>
+                    <a href="mailto:info@abniehrahbord.com" class="hover:text-primary transition-colors font-inter" dir="ltr">info@abniehrahbord.com</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<!-- Quick Preview Modal -->
+<div id="quick-view-modal" class="hidden fixed inset-0 z-50 bg-black/60 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl max-w-2xl w-full max-h-[90vh] overflow-y-auto p-6 shadow-2xl relative">
+        <button id="modal-close-btn" class="absolute top-4 left-4 text-muted hover:text-ink p-2 rounded-full hover:bg-surface transition-colors">
+            <span class="material-symbols-outlined text-[24px]">close</span>
+        </button>
+        <div id="modal-content">
+            <!-- Injected dynamically -->
+        </div>
+    </div>
+</div>
+
+<!-- Load Shared Projects Data -->
+<script src="/projects-data.js"></script>
+
+<script>
+    // Mobile Menu Logic
+    const menuBtn = document.getElementById('mobile-menu-btn');
+    const closeBtn = document.getElementById('mobile-menu-close');
+    const drawer = document.getElementById('mobile-menu-drawer');
+    const drawerContent = drawer ? drawer.querySelector('div') : null;
+
+    if (menuBtn && closeBtn && drawer && drawerContent) {
+        function openMenu() {
+            drawer.classList.remove('hidden');
+            setTimeout(() => {
+                drawer.classList.remove('opacity-0');
+                drawerContent.classList.remove('translate-x-full');
+            }, 10);
+        }
+        function closeMenu() {
+            drawer.classList.add('opacity-0');
+            drawerContent.classList.add('translate-x-full');
+            setTimeout(() => {
+                drawer.classList.add('hidden');
+            }, 300);
+        }
+        menuBtn.addEventListener('click', openMenu);
+        closeBtn.addEventListener('click', closeMenu);
+        drawer.addEventListener('click', (e) => {
+            if (e.target === drawer) closeMenu();
+        });
+    }
+
+    // Projects Grid Filtering & Search Logic
+    (function() {
+        const projects = window.PROJECTS_DATA || [];
+        const grid = document.getElementById('projects-grid');
+        const countBadge = document.getElementById('projects-count');
+        const searchInput = document.getElementById('search-input');
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        const noResults = document.getElementById('no-results');
+
+        // Modal Elements
+        const modal = document.getElementById('quick-view-modal');
+        const modalClose = document.getElementById('modal-close-btn');
+        const modalContent = document.getElementById('modal-content');
+
+        let currentCategory = 'all';
+        let searchQuery = '';
+
+        function renderProjects() {
+            grid.innerHTML = '';
+            
+            const filtered = projects.filter(p => {
+                const matchCategory = currentCategory === 'all' || p.category === currentCategory;
+                const matchSearch = !searchQuery || 
+                    p.title.toLowerCase().includes(searchQuery) ||
+                    p.client.toLowerCase().includes(searchQuery) ||
+                    p.categoryLabel.toLowerCase().includes(searchQuery) ||
+                    p.description.toLowerCase().includes(searchQuery) ||
+                    (p.highlight && p.highlight.toLowerCase().includes(searchQuery)) ||
+                    (p.structures && p.structures.some(s => s.name.toLowerCase().includes(searchQuery)));
+                return matchCategory && matchSearch;
+            });
+
+            if (countBadge) {
+                countBadge.textContent = `${filtered.length} پروژه`;
+            }
+
+            if (filtered.length === 0) {
+                noResults.classList.remove('hidden');
+                grid.classList.add('hidden');
+                return;
+            } else {
+                noResults.classList.add('hidden');
+                grid.classList.remove('hidden');
+            }
+
+            filtered.forEach(p => {
+                const card = document.createElement('article');
+                card.className = 'bg-white border border-line rounded-2xl overflow-hidden group hover:border-primary transition-all duration-300 hover:shadow-lg flex flex-col justify-between';
+                
+                const photoCount = (p.gallery && p.gallery.length > 1) ? `<span class="bg-black/60 backdrop-blur-sm text-white px-2.5 py-1 rounded-full text-caption font-caption flex items-center gap-1"><span class="material-symbols-outlined text-[14px]">photo_library</span>${p.gallery.length} عکس</span>` : '';
+                
+                const featuredBadge = p.featured ? `<span class="bg-primary text-white px-2.5 py-0.5 rounded-full text-caption font-bold flex items-center gap-1"><span class="material-symbols-outlined text-[13px]">star</span>پروژه شاخص</span>` : '';
+
+                card.innerHTML = `
+                    <div>
+                        <!-- Image Cover -->
+                        <div class="h-52 w-full bg-surface-dim relative overflow-hidden">
+                            <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="${p.title}" src="${p.image}"/>
+                            <div class="absolute top-3 right-3 flex items-center gap-2">
+                                <span class="bg-white/90 backdrop-blur-sm text-ink px-2.5 py-1 rounded-full font-caption text-caption border border-line font-medium">${p.categoryLabel}</span>
+                                ${featuredBadge}
+                            </div>
+                            <div class="absolute bottom-3 left-3">
+                                ${photoCount}
+                            </div>
+                        </div>
+
+                        <!-- Card Body -->
+                        <div class="p-5 border-t border-line flex flex-col gap-3">
+                            <div class="flex justify-between items-start gap-2">
+                                <h3 class="font-headline-h2 text-lg text-ink font-bold group-hover:text-primary transition-colors leading-snug">${p.title}</h3>
+                            </div>
+
+                            <!-- Meta Details -->
+                            <div class="flex flex-wrap items-center gap-2 text-caption text-muted">
+                                <span class="bg-surface px-2.5 py-1 rounded-md border border-line flex items-center gap-1">
+                                    <span class="material-symbols-outlined text-[14px] text-primary">business</span>
+                                    ${p.client}
+                                </span>
+                                <span class="bg-primary/5 text-primary px-2.5 py-1 rounded-md border border-primary/20 font-inter font-bold">
+                                    ${p.totalArea}
+                                </span>
+                            </div>
+
+                            <!-- Highlight Pill -->
+                            ${p.highlight ? `
+                                <div class="bg-surface-container-low text-on-surface-variant px-3 py-1.5 rounded-lg text-xs font-medium border border-line flex items-center gap-1.5">
+                                    <span class="material-symbols-outlined text-primary text-[16px]">verified</span>
+                                    <span>${p.highlight}</span>
+                                </div>
+                            ` : ''}
+
+                            <p class="font-body-md text-xs text-muted leading-relaxed line-clamp-2">${p.description}</p>
+                        </div>
+                    </div>
+
+                    <!-- Card Actions -->
+                    <div class="p-5 pt-0 border-t border-line/50 mt-2 flex items-center justify-between gap-2">
+                        <a class="inline-flex items-center gap-1 text-primary font-label-md text-xs font-bold hover:text-on-primary-fixed-variant transition-colors" href="project-details.html?id=${p.id}">
+                            مشاهده جزئیات کامل
+                            <span class="material-symbols-outlined text-[16px]">arrow_back</span>
+                        </a>
+                        <button class="quick-view-btn text-muted hover:text-primary p-2 rounded-full hover:bg-surface transition-colors" data-id="${p.id}" title="پیش‌نمایش سریع">
+                            <span class="material-symbols-outlined text-[20px]">visibility</span>
+                        </button>
+                    </div>
+                `;
+
+                // Quick View Trigger
+                const quickBtn = card.querySelector('.quick-view-btn');
+                quickBtn.addEventListener('click', (e) => {
+                    e.preventDefault();
+                    openQuickView(p);
+                });
+
+                grid.appendChild(card);
+            });
+        }
+
+        // Quick View Modal
+        function openQuickView(p) {
+            const galleryHtml = (p.gallery || [p.image]).map(img => `
+                <div class="h-44 rounded-xl overflow-hidden border border-line shrink-0 w-64 snap-start">
+                    <img src="${img}" alt="${p.title}" class="w-full h-full object-cover"/>
+                </div>
+            `).join('');
+
+            const specsHtml = (p.specs || []).map(s => `
+                <div class="flex justify-between py-2 border-b border-line text-xs">
+                    <span class="text-muted font-medium">${s.label}:</span>
+                    <span class="text-ink font-bold">${s.value}</span>
+                </div>
+            `).join('');
+
+            modalContent.innerHTML = `
+                <div class="flex items-center gap-2 mb-2">
+                    <span class="px-2.5 py-0.5 bg-surface-container text-primary rounded-full text-caption font-bold">${p.categoryLabel}</span>
+                    <span class="px-2.5 py-0.5 bg-surface text-muted border border-line rounded-full text-caption">${p.client}</span>
+                </div>
+                <h2 class="font-headline-h2 text-xl text-ink font-bold mb-4">${p.title}</h2>
+                
+                <!-- Horizontal Gallery -->
+                <div class="flex gap-3 overflow-x-auto pb-4 snap-x mb-4">
+                    ${galleryHtml}
+                </div>
+
+                <p class="font-body-md text-sm text-muted leading-relaxed mb-4 text-justify">${p.description}</p>
+
+                <!-- Specs List -->
+                <div class="bg-surface rounded-xl p-4 border border-line mb-6">
+                    <h4 class="font-label-md text-xs font-bold text-ink mb-2 flex items-center gap-1">
+                        <span class="material-symbols-outlined text-[16px] text-primary">tune</span>
+                        مشخصات فنی و ساختارها
+                    </h4>
+                    <div class="flex flex-col">
+                        ${specsHtml}
+                    </div>
+                </div>
+
+                <div class="flex items-center justify-between gap-4 pt-2 border-t border-line">
+                    <a href="project-details.html?id=${p.id}" class="bg-primary hover:bg-surface-tint text-white px-6 py-2.5 rounded-full font-label-md text-xs transition-colors flex items-center gap-1.5 shadow-sm">
+                        صفحه اختصاصی پروژه
+                        <span class="material-symbols-outlined text-[16px]">arrow_back</span>
+                    </a>
+                    <a href="tel:02126702115" class="text-primary hover:underline text-xs flex items-center gap-1 font-inter" dir="ltr">
+                        <span class="material-symbols-outlined text-[16px]">call</span>
+                        ۰۲۱-۲۶۷۰۲۱۱۵
+                    </a>
+                </div>
+            `;
+            modal.classList.remove('hidden');
+        }
+
+        modalClose.addEventListener('click', () => modal.classList.add('hidden'));
+        modal.addEventListener('click', (e) => {
+            if (e.target === modal) modal.classList.add('hidden');
+        });
+
+        // Filter Buttons
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                filterBtns.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                currentCategory = btn.getAttribute('data-cat');
+                renderProjects();
+            });
+        });
+
+        // Search Input
+        searchInput.addEventListener('input', (e) => {
+            searchQuery = e.target.value.trim().toLowerCase();
+            renderProjects();
+        });
+
+        // Initial Render
+        renderProjects();
+    })();
+</script>
+
+</body>
+</html>

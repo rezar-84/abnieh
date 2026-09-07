@@ -1,0 +1,8 @@
+node_modules/
+dist/
+scratch/
+downloaded_screens/
+test_home.html
+.DS_Store
+.env
+.env.*
