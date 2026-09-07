@@ -203,182 +203,184 @@
     </div>
 </header>
 
-    <main class="flex-grow">
+    <main class="flex-grow max-w-max-width mx-auto px-margin-mobile md:px-margin-desktop py-stack-lg w-full">
         
 <!-- Breadcrumb & Intro Band -->
-<div class="w-full flex flex-col gap-4">
-<!-- Breadcrumb & Back Link Row -->
-<div class="flex justify-between items-center w-full">
-<nav aria-label="Breadcrumb" class="text-muted text-[0.85rem] font-body-md flex items-center gap-2">
-<a class="hover:text-primary transition-colors" href="index.html">خانه</a>
-<span class="material-symbols-outlined text-[14px]">arrow_back</span>
-<a class="hover:text-primary transition-colors" href="products.html">محصولات</a>
-<span class="material-symbols-outlined text-[14px]">arrow_back</span>
-<span class="text-ink font-medium">صفحات و پنل‌ها</span>
-</nav>
-<a class="text-primary hover:text-brand-deep text-label-md font-label-md flex items-center gap-1 group transition-colors" href="products.html">
-<span class="material-symbols-outlined text-[18px] group-hover:-translate-x-1 transition-transform">arrow_forward</span>
-                    بازگشت به محصولات
-                </a>
+<div class="w-full flex flex-col gap-4 mb-stack-md">
+    <!-- Breadcrumb & Back Link Row -->
+    <div class="flex justify-between items-center w-full">
+        <nav aria-label="Breadcrumb" class="text-muted text-[0.85rem] font-body-md flex items-center gap-2">
+            <a class="hover:text-primary transition-colors" href="index.html">خانه</a>
+            <span class="material-symbols-outlined text-[14px]">arrow_back</span>
+            <a class="hover:text-primary transition-colors" href="products.html">محصولات</a>
+            <span class="material-symbols-outlined text-[14px]">arrow_back</span>
+            <span id="product-breadcrumb-cat" class="text-ink font-medium">صفحات و پنل‌ها</span>
+        </nav>
+        <a class="text-primary hover:text-brand-deep text-label-md font-label-md flex items-center gap-1 group transition-colors" href="products.html">
+            <span class="material-symbols-outlined text-[18px] group-hover:-translate-x-1 transition-transform">arrow_forward</span>
+            بازگشت به کاتالوگ
+        </a>
+    </div>
+
+    <!-- Header -->
+    <div class="flex flex-col gap-2 mt-2">
+        <div class="flex items-center gap-3 flex-wrap">
+            <span id="product-badge" class="bg-primary/10 text-primary font-inter font-bold px-3 py-1 rounded-full text-xs border border-primary/20">Acoustic</span>
+            <span id="product-category-label" class="bg-surface text-muted px-3 py-1 rounded-full text-xs border border-line">صفحات روکش‌دار گچی</span>
+        </div>
+        <h1 id="product-title" class="font-headline-h1 text-headline-h1 md:font-display-lg md:text-display-lg text-ink">پنل گچی تصفیه‌کننده هوا و آکوستیک Cleaneo Random Plus</h1>
+        <p id="product-summary" class="font-body-lg text-body-lg text-muted max-w-3xl leading-relaxed">راهکاری نوآورانه برای ارتقای کیفیت هوای داخل ساختمان و کنترل صوت، مناسب برای فضاهای درمانی، آموزشی و اداری با طراحی مدرن و ساختار یکپارچه.</p>
+    </div>
+
+    <!-- Provenance Strip -->
+    <div class="bg-surface border border-line rounded-xl px-4 py-2 mt-2 w-fit flex items-center gap-4 text-muted text-[0.85rem] font-body-md flex-wrap">
+        <div class="flex items-center gap-1.5">
+            <span class="material-symbols-outlined text-[18px] text-primary">verified</span>
+            <span id="product-standard">استاندارد DIN 18180 / EN 520</span>
+        </div>
+        <div class="w-px h-4 bg-line hidden sm:block"></div>
+        <div class="flex items-center gap-1.5">
+            <span class="material-symbols-outlined text-[18px] text-primary">factory</span>
+            <span id="product-origin">تولید استاندارد کی‌پلاس (+K)</span>
+        </div>
+    </div>
 </div>
-<!-- Header -->
-<div class="flex flex-col gap-2 mt-4">
-<h1 class="font-display-lg text-display-lg text-ink">پنل گچی تصفیه‌کننده هوا و آکوستیک Cleaneo Random Plus</h1>
-<p class="font-body-lg text-body-lg text-muted max-w-3xl">راهکاری نوآورانه برای ارتقای کیفیت هوای داخل ساختمان و کنترل صوت، مناسب برای فضاهای درمانی، آموزشی و اداری با طراحی مدرن و ساختار یکپارچه.</p>
-</div>
-<!-- Provenance Strip -->
-<div class="bg-surface border border-line rounded-DEFAULT px-4 py-2 mt-2 w-fit flex items-center gap-4 text-muted text-[0.85rem] font-body-md">
-<div class="flex items-center gap-1">
-<span class="material-symbols-outlined text-[16px]">verified</span>
-<span>استاندارد DIN 18180</span>
-</div>
-<div class="w-px h-4 bg-line"></div>
-<div class="flex items-center gap-1">
-<span class="material-symbols-outlined text-[16px]">factory</span>
-<span>ساخت ایران / تحت لیسانس</span>
-</div>
-</div>
-</div>
+
 <!-- Bento Gallery -->
-<section class="w-full grid grid-cols-1 md:grid-cols-3 gap-gutter h-auto md:h-[600px]">
-<div class="md:col-span-2 h-[300px] md:h-full rounded-xl border border-line overflow-hidden relative group">
-<img alt="Main product view of Cleaneo Random Plus acoustic panel" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida/AP1WRLvy3d8WebMdaJ7eqpBezsUk0a6N6oNtze5VSAsem7BfjNetokqtrRBe6exNZHdzB9svXkIv8hVSWf8HSiFRCdo12PJG2Jt4sjsizWgPc4EtnNlp_vboV7qyw13kJZvOeHCLUCUL_6ItEbmy6-fuFsTjMSE2qsVNuZkkuKrSfxR4BpIcmmf1cfPuUPrI-9eGJbr9hppDaL_j4VeDOfFymgDVIAkMayaR7qE1in1y0sg72KMu9dM8D6XYUNc"/>
-<div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent pointer-events-none"></div>
-<div class="absolute bottom-4 right-4 bg-white/90 backdrop-blur-sm px-3 py-1 rounded-full border border-line flex items-center gap-2">
-<span class="material-symbols-outlined text-[16px] text-ink">zoom_in</span>
-<span class="text-caption font-caption text-ink">نمای کلی نصب شده</span>
-</div>
-</div>
-<div class="flex flex-col gap-gutter h-[400px] md:h-full">
-<div class="flex-1 rounded-xl border border-line overflow-hidden relative bg-surface-container-high group" data-alt="A close-up macro shot of a white architectural acoustic gypsum panel with random circular perforations. The lighting is crisp and modern, highlighting the clean edges and texture of the material in a professional B2B catalog style. Shadows fall cleanly to emphasize depth. High resolution, architectural photography aesthetic." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDuinSO5KL0u3WuvgRaQllMJCujPQSTRTlPz7adYV_Jfk-yOJ0RGFNSSUeZLd7GIh4rV8HuzM4x4x9aZlm6Hqz5WsnLGC5i6POIu3u62fuzufuztKy8mw3J6BpoJEPraG-00Ym0dZDuiOxUQ0uz2-K2WQjmiL3leOTHUhMAeF2LjQvejlC7kqOa9mQeCZu_stp4tPjn76Btzcs6iO0RiLX_Sos0JcHyt2KVjuDMSSnmJZTv7L1a-u-Jqg')">
-<div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent pointer-events-none"></div>
-<div class="absolute bottom-4 right-4 bg-white/90 backdrop-blur-sm px-3 py-1 rounded-full border border-line flex items-center gap-2">
-<span class="material-symbols-outlined text-[16px] text-ink">texture</span>
-<span class="text-caption font-caption text-ink">جزئیات سطح</span>
-</div>
-</div>
-<div class="flex-1 rounded-xl border border-line overflow-hidden relative bg-surface-container-high group" data-alt="A bright, modern interior space such as an upscale office or clinic hallway, featuring a seamlessly installed ceiling made of white perforated acoustic panels. Sunlight streams in from a side window, casting soft shadows. The atmosphere is quiet, clean, and highly professional. Wide angle interior photography." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDSspgZM9ZvcpUWaHOLoItm2JWMiZ7VA0dtmT3O70gvhf8I1L_4Jf_UDfiwWFg5Eyc7Hj8BKM2xks9yQQTBz54FCxz65XhyXzXf_P86mzAGdO84wg-7etFc8xA580bn0aRBMfV-GRM1uDhTtl8gtL9Totf1XTpeQTgfQY5p593BhQqNTrce5m3pKmMNEMZuMRT1jizGsS8-DfLsQd-iq1NphaslxpsBEWKtPisTXEG9_CFqiZ2UHHt0DA')">
-<div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent pointer-events-none"></div>
-<div class="absolute bottom-4 right-4 bg-white/90 backdrop-blur-sm px-3 py-1 rounded-full border border-line flex items-center gap-2">
-<span class="material-symbols-outlined text-[16px] text-ink">architecture</span>
-<span class="text-caption font-caption text-ink">کاربرد در فضا</span>
-</div>
-</div>
-</div>
+<section class="w-full grid grid-cols-1 md:grid-cols-3 gap-gutter h-auto md:h-[500px]">
+    <div class="md:col-span-2 h-[300px] md:h-full rounded-2xl border border-line overflow-hidden relative group bg-surface flex items-center justify-center p-4">
+        <img id="main-product-img" alt="Main product view" class="w-full h-full object-contain transition-transform duration-700 group-hover:scale-105" src=""/>
+        <div class="absolute inset-0 bg-gradient-to-t from-black/30 to-transparent pointer-events-none"></div>
+        <div class="absolute bottom-4 right-4 bg-white/90 backdrop-blur-sm px-3.5 py-1.5 rounded-full border border-line flex items-center gap-2 shadow-sm">
+            <span class="material-symbols-outlined text-[16px] text-primary">zoom_in</span>
+            <span class="text-caption font-caption text-ink">نمای اصلی محصول</span>
+        </div>
+    </div>
+    <div id="gallery-side-container" class="flex flex-col gap-gutter h-auto md:h-full">
+        <!-- Secondary images loaded here -->
+    </div>
 </section>
+
 <!-- Main Content & Specs Grid -->
 <div class="w-full grid grid-cols-1 lg:grid-cols-3 gap-gutter mt-stack-md">
-<!-- Description Column -->
-<div class="lg:col-span-1 flex flex-col gap-6">
-<div class="prose prose-slate max-w-none text-on-surface font-body-md text-body-md" style="line-height: 2.1;">
-<h3 class="font-headline-h2 text-headline-h2 text-ink mb-4 pb-2 border-b border-line inline-block">توضیحات تکمیلی</h3>
-<p class="mb-4 text-justify">
-                        پنل‌های گچی Cleaneo Random Plus با بهره‌گیری از تکنولوژی زئولیت در هسته گچی خود، قابلیت جذب و تجزیه آلاینده‌های هوا نظیر فرمالدهیدها و بوی نامطبوع را دارا می‌باشند. این ویژگی در کنار ساختار سوراخ‌دار نامنظم (Random)، علاوه بر ایجاد یک الگوی بصری مدرن و جذاب، به طور چشمگیری زمان بازگشت صدا (Reverberation Time) را کاهش داده و آکوستیک فضا را بهبود می‌بخشد.
+    <!-- Description Column -->
+    <div class="lg:col-span-1 flex flex-col gap-6">
+        <div class="bg-white border border-line rounded-2xl p-6 shadow-sm">
+            <h3 class="font-headline-h2 text-headline-h2 text-ink mb-4 pb-2 border-b border-line flex items-center gap-2">
+                <span class="material-symbols-outlined text-primary text-[22px]">description</span>
+                معرفی و کاربرد
+            </h3>
+            <div id="product-long-desc" class="prose prose-slate max-w-none text-on-surface font-body-md text-body-md leading-relaxed text-justify space-y-4">
+                <!-- Injected via JS -->
+            </div>
+            
+            <!-- Tags -->
+            <div class="mt-6 pt-4 border-t border-line">
+                <span class="text-caption text-muted font-bold block mb-2">ویژگی‌های برجسته:</span>
+                <div id="product-tags-container" class="flex flex-wrap gap-2">
+                    <!-- Injected via JS -->
+                </div>
+            </div>
+        </div>
+
+        <!-- Downloads / Documents Box -->
+        <div class="bg-white border border-line rounded-2xl p-6 shadow-sm flex flex-col gap-4">
+            <h3 class="font-headline-h2 text-headline-h2 text-ink flex items-center gap-2 pb-2 border-b border-line">
+                <span class="material-symbols-outlined text-primary text-[22px]">folder_open</span>
+                مدارک و کاتالوگ فنی
+            </h3>
+            <div class="flex flex-col gap-3">
+                <button onclick="handleDownload('datasheet')" class="flex items-center justify-between p-3.5 rounded-xl border border-line bg-surface hover:bg-white hover:border-primary hover:shadow-sm transition-all group text-right">
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-lg bg-error/10 text-error flex items-center justify-center shrink-0">
+                            <span class="material-symbols-outlined">picture_as_pdf</span>
+                        </div>
+                        <div class="flex flex-col">
+                            <span id="download-sheet-title" class="font-label-md text-label-md text-ink group-hover:text-primary transition-colors">دیتاشیت فنی محصول</span>
+                            <span class="font-caption text-caption text-muted dir-ltr text-right">PDF - نسخه استاندارد</span>
+                        </div>
+                    </div>
+                    <span class="material-symbols-outlined text-muted group-hover:text-primary transition-colors">download</span>
+                </button>
+                <button onclick="handleDownload('dwg')" class="flex items-center justify-between p-3.5 rounded-xl border border-line bg-surface hover:bg-white hover:border-primary hover:shadow-sm transition-all group text-right">
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-lg bg-primary/10 text-primary flex items-center justify-center shrink-0">
+                            <span class="material-symbols-outlined">design_services</span>
+                        </div>
+                        <div class="flex flex-col">
+                            <span class="font-label-md text-label-md text-ink group-hover:text-primary transition-colors">جزئیات اجرایی اتصالات (DWG)</span>
+                            <span class="font-caption text-caption text-muted dir-ltr text-right">ZIP - فایل نقشه‌های اتوکد</span>
+                        </div>
+                    </div>
+                    <span class="material-symbols-outlined text-muted group-hover:text-primary transition-colors">download</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Specifications Table Column -->
+    <div class="lg:col-span-2 flex flex-col gap-4">
+        <div class="bg-white border border-line rounded-2xl p-6 shadow-sm">
+            <h3 class="font-headline-h2 text-headline-h2 text-ink flex items-center gap-2 mb-4 pb-2 border-b border-line">
+                <span class="material-symbols-outlined text-primary text-[22px]">analytics</span>
+                جدول مشخصات فنی و استانداردهای فیزیکی
+            </h3>
+            <div class="overflow-x-auto rounded-xl border border-line bg-white">
+                <table class="w-full text-right border-collapse">
+                    <thead class="bg-surface border-b border-line">
+                        <tr>
+                            <th class="py-3.5 px-6 font-label-md text-label-md text-ink w-1/3">پارامتر / ویژگی</th>
+                            <th class="py-3.5 px-6 font-label-md text-label-md text-ink w-2/3 border-r border-line">مقدار / مشخصات استاندارد</th>
+                        </tr>
+                    </thead>
+                    <tbody id="product-specs-body" class="font-body-md text-body-md text-on-surface">
+                        <!-- Injected via JS -->
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Certified Guarantee Notice -->
+            <div class="mt-6 bg-[#E8F7ED] border border-[#28a745]/30 rounded-xl p-4 flex items-start gap-3">
+                <span class="material-symbols-outlined text-[#28a745] text-[22px] shrink-0 mt-0.5">verified_user</span>
+                <div>
+                    <h4 class="font-label-md font-bold text-ink mb-1">تضمین اصالت کالا و انطباق فنی</h4>
+                    <p class="font-body-md text-body-md text-muted text-sm leading-relaxed">
+                        کلیه اقلام ساخت‌وساز خشک ارائه‌شده توسط شرکت ابنیه راهبرد ساخت ایرانیان منطبق با استانداردهای رسمی کی‌پلاس (+K) بوده و همراه با برگه اصالت و تاییدیه کنترل کیفیت کارخانه ارائه می‌گردد.
                     </p>
-<p class="text-justify">
-                        طراحی لبه‌های این پنل‌ها به گونه‌ای است که امکان نصب بدون درز و ایجاد یکپارچگی کامل در سقف کاذب را فراهم می‌آورد. این محصول ایده‌آل برای استفاده در فضاهایی است که نیازمند استانداردهای بالای بهداشت هوای تنفسی و کنترل دقیق صوت هستند.
-                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
 </div>
-<!-- Tags -->
-<div class="flex flex-wrap gap-2 mt-4">
-<span class="bg-surface text-muted px-4 py-1.5 rounded-full font-label-md text-label-md">آکوستیک</span>
-<span class="bg-surface text-muted px-4 py-1.5 rounded-full font-label-md text-label-md">تصفیه هوا</span>
-<span class="bg-surface text-muted px-4 py-1.5 rounded-full font-label-md text-label-md">سقف کاذب یکپارچه</span>
-<span class="bg-surface text-muted px-4 py-1.5 rounded-full font-label-md text-label-md">طراحی نامنظم</span>
+
+<!-- Related Products Section -->
+<div class="w-full mt-stack-lg">
+    <div class="flex items-center justify-between mb-4">
+        <h3 class="font-headline-h2 text-headline-h2 text-ink flex items-center gap-2">
+            <span class="material-symbols-outlined text-primary">view_carousel</span>
+            سایر محصولات مرتبط
+        </h3>
+        <a href="products.html" class="text-primary hover:text-brand-deep text-sm font-label-md flex items-center gap-1 group">
+            مشاهده تمام محصولات
+            <span class="material-symbols-outlined text-[16px] group-hover:-translate-x-1 transition-transform">arrow_forward</span>
+        </a>
+    </div>
+    <div id="related-products-grid" class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+        <!-- Injected via JS -->
+    </div>
 </div>
-</div>
-<!-- Specifications Table Column -->
-<div class="lg:col-span-2 flex flex-col gap-4">
-<h3 class="font-headline-h2 text-headline-h2 text-ink flex items-center gap-2">
-<span class="material-symbols-outlined text-primary">analytics</span>
-                    مشخصات فنی
-                </h3>
-<div class="overflow-x-auto rounded-lg border border-line bg-white">
-<table class="w-full text-right border-collapse">
-<thead class="bg-surface border-b border-line">
-<tr>
-<th class="py-4 px-6 font-label-md text-label-md text-ink w-1/3">ویژگی</th>
-<th class="py-4 px-6 font-label-md text-label-md text-ink w-2/3 border-r border-line">مقدار / توضیحات</th>
-</tr>
-</thead>
-<tbody class="font-body-md text-body-md text-on-surface">
-<tr class="border-b border-line hover:bg-surface/50 transition-colors">
-<td class="py-4 px-6">ابعاد استاندارد</td>
-<td class="py-4 px-6 border-r border-line font-label-md text-left text-ink dir-ltr">12.5 × 1200 × 2400 mm</td>
-</tr>
-<tr class="bg-surface/30 border-b border-line hover:bg-surface/50 transition-colors">
-<td class="py-4 px-6">ضخامت پنل</td>
-<td class="py-4 px-6 border-r border-line font-label-md text-left text-ink dir-ltr">12.5 mm</td>
-</tr>
-<tr class="border-b border-line hover:bg-surface/50 transition-colors">
-<td class="py-4 px-6">وزن مخصوص تقریبی</td>
-<td class="py-4 px-6 border-r border-line font-label-md text-left text-ink dir-ltr">8.5 - 9.5 kg/m²</td>
-</tr>
-<tr class="bg-surface/30 border-b border-line hover:bg-surface/50 transition-colors">
-<td class="py-4 px-6">نوع لبه</td>
-<td class="py-4 px-6 border-r border-line">لبه 4 طرف SK (صاف) برای درزگیری یکپارچه</td>
-</tr>
-<tr class="border-b border-line hover:bg-surface/50 transition-colors">
-<td class="py-4 px-6">الگوی سوراخ‌کاری</td>
-<td class="py-4 px-6 border-r border-line">نامنظم (Random Plus) 8/15/20 R</td>
-</tr>
-<tr class="bg-surface/30 border-b border-line hover:bg-surface/50 transition-colors">
-<td class="py-4 px-6">استانداردهای مرجع</td>
-<td class="py-4 px-6 border-r border-line">DIN 18180, EN 520, DIN EN 14190</td>
-</tr>
-<tr class="hover:bg-surface/50 transition-colors">
-<td class="py-4 px-6">موارد استفاده</td>
-<td class="py-4 px-6 border-r border-line">سقف‌های کاذب یکپارچه آکوستیک در فضاهای داخلی خشک</td>
-</tr>
-</tbody>
-</table>
-</div>
-<!-- Documents & Downloads -->
-<div class="mt-8 flex flex-col gap-4">
-<h3 class="font-headline-h2 text-headline-h2 text-ink flex items-center gap-2">
-<span class="material-symbols-outlined text-primary">folder_open</span>
-                        مدارک و کاتالوگ
-                    </h3>
-<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-<a class="flex items-center justify-between p-4 rounded-lg border border-line bg-white hover:bg-surface hover:border-primary transition-all group" href="#">
-<div class="flex items-center gap-3">
-<div class="w-10 h-10 rounded bg-error/10 text-error flex items-center justify-center">
-<span class="material-symbols-outlined">picture_as_pdf</span>
-</div>
-<div class="flex flex-col">
-<span class="font-label-md text-label-md text-ink group-hover:text-primary transition-colors">دیتاشیت فنی Cleaneo</span>
-<span class="font-caption text-caption text-muted dir-ltr text-right">PDF - 1.2 MB</span>
-</div>
-</div>
-<span class="material-symbols-outlined text-muted group-hover:text-primary transition-colors">download</span>
-</a>
-<a class="flex items-center justify-between p-4 rounded-lg border border-line bg-white hover:bg-surface hover:border-primary transition-all group" href="#">
-<div class="flex items-center gap-3">
-<div class="w-10 h-10 rounded bg-primary/10 text-primary flex items-center justify-center">
-<span class="material-symbols-outlined">design_services</span>
-</div>
-<div class="flex flex-col">
-<span class="font-label-md text-label-md text-ink group-hover:text-primary transition-colors">جزئیات اجرایی (DWG)</span>
-<span class="font-caption text-caption text-muted dir-ltr text-right">ZIP - 4.5 MB</span>
-</div>
-</div>
-<span class="material-symbols-outlined text-muted group-hover:text-primary transition-colors">download</span>
-</a>
-</div>
-</div>
-</div>
-</div>
+
 <!-- Call to Action Banner -->
-<div class="w-full mt-stack-lg bg-surface border border-line rounded-xl p-8 flex flex-col md:flex-row items-center justify-between gap-6 relative overflow-hidden">
-<div class="absolute -left-20 -top-20 w-64 h-64 bg-primary/5 rounded-full blur-3xl pointer-events-none"></div>
-<div class="flex flex-col gap-2 relative z-10 text-center md:text-right">
-<h4 class="font-headline-h2 text-headline-h2 text-ink">نیاز به مشاوره فنی یا استعلام قیمت دارید؟</h4>
-<p class="font-body-md text-body-md text-muted">تیم مهندسی ما آماده ارائه راهکارهای تخصصی برای پروژه‌های شماست.</p>
-</div>
-<button class="relative z-10 bg-brand text-white px-8 py-3 rounded-full font-label-md text-label-md hover:bg-brand-deep transition-colors flex items-center gap-2 whitespace-nowrap shadow-sm hover:shadow-md">
-<span class="material-symbols-outlined text-[20px]">assignment</span>
-                ثبت درخواست و استعلام
-            </button>
+<div class="w-full mt-stack-lg bg-surface border border-line rounded-2xl p-8 flex flex-col md:flex-row items-center justify-between gap-6 relative overflow-hidden shadow-sm">
+    <div class="absolute -left-20 -top-20 w-64 h-64 bg-primary/5 rounded-full blur-3xl pointer-events-none"></div>
+    <div class="flex flex-col gap-2 relative z-10 text-center md:text-right">
+        <h4 class="font-headline-h2 text-headline-h2 text-ink">نیاز به مشاوره تخصصی یا استعلام قیمت این محصول دارید؟</h4>
+        <p class="font-body-md text-body-md text-muted">تیم مهندسی فروش ابنیه راهبرد ساخت آماده ارائه پیش‌فاکتور و برآورد متریال پروژه شماست.</p>
+    </div>
+    <a id="product-inquiry-btn" href="contact.html" class="relative z-10 bg-primary hover:bg-surface-tint text-white px-8 py-3.5 rounded-full font-label-md text-label-md transition-all flex items-center gap-2 whitespace-nowrap shadow-sm hover:shadow-md shrink-0">
+        <span class="material-symbols-outlined text-[20px]">assignment</span>
+        ثبت درخواست و استعلام قیمت
+    </a>
 </div>
 
     </main>
@@ -488,6 +490,119 @@
             activeLink.classList.add('text-primary', 'font-bold', 'border-b-2', 'border-primary');
         }
     }
+</script>
+<script src="/products-data.js"></script>
+<script>
+    function handleDownload(type) {
+        const productTitle = document.getElementById('product-title')?.textContent || 'محصول';
+        const docName = type === 'datasheet' ? 'دیتاشیت فنی' : 'نقشه‌های اجرایی DWG';
+        alert(`درخواست دانلود ${docName} برای "${productTitle}".\nجهت دریافت آخرین نسخه معتبر و بهینه‌سازی شده، مستندات از طریق واحد فنی و مهندسی ابنیه راهبرد ساخت ارائه می‌گردد.`);
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+        const products = window.PRODUCTS_DATA || [];
+        if (!products.length) return;
+
+        const params = new URLSearchParams(window.location.search);
+        const productId = params.get('id') || 'cleaneo';
+        const product = products.find(p => p.id === productId) || products[0];
+
+        // Update Title & Meta
+        document.title = `${product.title} - ابنیه راهبرد ساخت ایرانیان`;
+
+        // Update Breadcrumb & Header
+        const breadcrumbCat = document.getElementById('product-breadcrumb-cat');
+        if (breadcrumbCat) breadcrumbCat.textContent = product.categoryLabel;
+
+        const badgeEl = document.getElementById('product-badge');
+        if (badgeEl) badgeEl.textContent = product.badge;
+
+        const catLabelEl = document.getElementById('product-category-label');
+        if (catLabelEl) catLabelEl.textContent = product.categoryLabel;
+
+        const titleEl = document.getElementById('product-title');
+        if (titleEl) titleEl.textContent = product.title;
+
+        const summaryEl = document.getElementById('product-summary');
+        if (summaryEl) summaryEl.textContent = product.shortDesc;
+
+        // Inquiry Button URL
+        const inquiryBtn = document.getElementById('product-inquiry-btn');
+        if (inquiryBtn) {
+            inquiryBtn.href = `contact.html?subject=${encodeURIComponent('استعلام و مشاوره فنی: ' + product.title)}`;
+        }
+
+        // Main Image
+        const mainImg = document.getElementById('main-product-img');
+        if (mainImg) {
+            mainImg.src = product.image;
+            mainImg.alt = product.title;
+        }
+
+        // Gallery Side Container
+        const gallerySide = document.getElementById('gallery-side-container');
+        if (gallerySide) {
+            const galleryImages = (product.gallery && product.gallery.length > 0) ? product.gallery : [product.image];
+            gallerySide.innerHTML = galleryImages.slice(0, 2).map((imgUrl, idx) => `
+                <div class="flex-1 rounded-2xl border border-line overflow-hidden relative bg-surface p-2 flex items-center justify-center cursor-pointer group hover:border-primary transition-all" onclick="document.getElementById('main-product-img').src='${imgUrl}'">
+                    <img src="${imgUrl}" alt="${product.title} ${idx + 1}" class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-500 max-h-48 md:max-h-none"/>
+                    <div class="absolute bottom-3 right-3 bg-white/90 backdrop-blur-sm px-2.5 py-1 rounded-full border border-line flex items-center gap-1 text-xs">
+                        <span class="material-symbols-outlined text-[14px] text-primary">photo_library</span>
+                        <span class="text-caption font-caption text-ink">تصویر ${idx + 1}</span>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        // Long Description
+        const descEl = document.getElementById('product-long-desc');
+        if (descEl) {
+            descEl.innerHTML = `<p>${product.description}</p>`;
+        }
+
+        // Tags
+        const tagsEl = document.getElementById('product-tags-container');
+        if (tagsEl) {
+            tagsEl.innerHTML = (product.tags || []).map(tag => `
+                <span class="bg-surface text-muted px-3 py-1 rounded-full font-label-md text-xs border border-line">${tag}</span>
+            `).join('');
+        }
+
+        // Specifications Table
+        const specsBody = document.getElementById('product-specs-body');
+        if (specsBody) {
+            specsBody.innerHTML = (product.specs || []).map((spec, i) => `
+                <tr class="${i % 2 === 1 ? 'bg-surface/30' : ''} border-b border-line hover:bg-surface/50 transition-colors">
+                    <td class="py-3.5 px-6 font-medium text-ink">${spec.label}</td>
+                    <td class="py-3.5 px-6 border-r border-line font-label-md text-muted">${spec.value}</td>
+                </tr>
+            `).join('');
+        }
+
+        // Related Products
+        const relatedGrid = document.getElementById('related-products-grid');
+        if (relatedGrid) {
+            const otherProducts = products.filter(p => p.id !== product.id).slice(0, 3);
+            relatedGrid.innerHTML = otherProducts.map(p => `
+                <a href="product-details.html?id=${encodeURIComponent(p.id)}" class="bg-white border border-line rounded-2xl overflow-hidden group hover:border-primary hover:shadow-md transition-all flex flex-col h-full">
+                    <div class="bg-surface h-40 p-4 flex items-center justify-center relative">
+                        <img src="${p.image}" alt="${p.title}" class="max-h-full object-contain group-hover:scale-105 transition-transform duration-300"/>
+                        <span class="absolute top-3 left-3 bg-primary/10 text-primary font-inter font-bold px-2 py-0.5 rounded text-xs">${p.badge}</span>
+                    </div>
+                    <div class="p-4 flex-grow flex flex-col justify-between border-t border-line">
+                        <div>
+                            <h4 class="font-headline-h2 text-body-md font-bold text-ink mb-1 group-hover:text-primary transition-colors">${p.title}</h4>
+                            <p class="text-caption text-muted line-clamp-2">${p.shortDesc}</p>
+                        </div>
+                        <div class="mt-3 pt-2 border-t border-dashed border-line flex items-center justify-between text-primary text-xs font-bold">
+                            <span>مشاهده مشخصات</span>
+                            <span class="material-symbols-outlined text-[16px] rtl:-scale-x-100">arrow_forward</span>
+                        </div>
+                    </div>
+                </a>
+            `).join('');
+        }
+    });
 </script>
 
 </body>

@@ -15,8 +15,9 @@ This project contains the responsive static front-end website for **Abnieh Rahbo
 * **`service-details.html`** — Technical detail layout for services
 * **`systems.html`** — Knauf systems overview (partitions, lining, ceilings)
 * **`system-details.html`** — Detailed technical specs table and related products for a Knauf system
-* **`products.html`** — Product catalog (gypsum boards, metal profiles, accessories)
-* **`product-details.html`** — Single product detail view (specs table, installation photos, gallery)
+* **`products.html`** — Product catalog with live search, category chips, and dynamic card generation
+* **`product-details.html`** — Single product detail view (specs table, technical downloads, interactive gallery, and related items)
+* **`products-data.js`** — Central dataset containing technical specifications, standard dimensions, badges, and galleries for K+ drywall products
 * **`projects.html`** — Showcase of national projects with live multi-category filters, search, and quick preview modal
 * **`project-details.html`** — Dedicated single project detail view with interactive gallery, fullscreen lightbox, technical structure breakdown, and specs table
 * **`projects-data.js`** — Central dataset containing technical specifications, clients, areas, and photo galleries for all national projects

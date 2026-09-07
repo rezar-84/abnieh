@@ -216,87 +216,52 @@
     </div>
 </header>
 
-    <main class="flex-grow">
+    <main class="flex-grow max-w-max-width mx-auto px-margin-mobile md:px-margin-desktop py-stack-lg w-full">
         
 <!-- Page Intro -->
 <header class="mb-stack-lg text-right">
-<span class="text-primary font-label-md text-label-md uppercase tracking-wider mb-stack-sm block">کاتالوگ</span>
-<h1 class="font-headline-h1 text-headline-h1 md:font-display-lg md:text-display-lg text-ink mb-stack-sm">محصولات</h1>
-<p class="font-body-lg text-body-lg text-muted max-w-2xl">پروفیل، صفحات گچی و سیمانی، تایل، اتصالات و نوارها.</p>
+    <div class="flex items-center gap-2 text-primary font-label-md text-label-md mb-2">
+        <span class="h-[1px] w-6 bg-primary"></span>
+        <span>کاتالوگ و مشخصات فنی</span>
+    </div>
+    <h1 class="font-headline-h1 text-headline-h1 md:font-display-lg md:text-display-lg text-ink mb-stack-sm">محصولات ساخت‌وساز خشک کناف</h1>
+    <p class="font-body-lg text-body-lg text-muted max-w-2xl leading-relaxed">تامین انواع صفحات روکش‌دار گچی، پنل‌های سیمانی آکوا، سازه‌های فولادی گالوانیزه و تایل‌های آکوستیک استاندارد.</p>
 </header>
+
 <!-- Filters & Search -->
-<div class="bg-white border border-line rounded-xl p-stack-md mb-stack-lg flex flex-col md:flex-row gap-stack-md items-center justify-between">
-<div class="relative w-full md:w-96">
-<span class="material-symbols-outlined absolute right-3 top-1/2 -translate-y-1/2 text-muted">search</span>
-<input class="w-full bg-surface border border-line rounded-lg py-2 pr-10 pl-4 focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary font-body-md text-body-md text-ink placeholder-muted" placeholder="جستجو در محصولات..." type="text"/>
+<div class="bg-white border border-line rounded-2xl p-4 md:p-6 mb-stack-lg flex flex-col md:flex-row gap-4 items-center justify-between shadow-sm">
+    <div class="relative w-full md:w-96">
+        <span class="material-symbols-outlined absolute right-3.5 top-1/2 -translate-y-1/2 text-muted text-[20px]">search</span>
+        <input id="product-search" class="w-full bg-surface border border-line rounded-xl py-2.5 pr-10 pl-4 focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary font-body-md text-sm text-ink placeholder-muted transition-all" placeholder="جستجو در محصولات، کدها یا کاربردها..." type="text"/>
+    </div>
+    <div class="flex flex-wrap gap-2 w-full md:w-auto items-center" id="category-filters">
+        <button data-cat="all" class="filter-btn active bg-primary text-white px-4 py-2 rounded-full font-label-md text-xs whitespace-nowrap shadow-sm transition-colors">همه</button>
+        <button data-cat="plasterboard" class="filter-btn bg-surface text-muted px-4 py-2 rounded-full font-label-md text-xs hover:bg-surface-variant transition-colors whitespace-nowrap">صفحات روکش‌دار و تایل</button>
+        <button data-cat="profile" class="filter-btn bg-surface text-muted px-4 py-2 rounded-full font-label-md text-xs hover:bg-surface-variant transition-colors whitespace-nowrap">پروفیل‌های گالوانیزه</button>
+        <button data-cat="cement" class="filter-btn bg-surface text-muted px-4 py-2 rounded-full font-label-md text-xs hover:bg-surface-variant transition-colors whitespace-nowrap">پنل‌های سیمانی</button>
+    </div>
+    <div class="hidden xl:flex items-center gap-1.5 text-muted text-caption font-medium shrink-0 bg-surface px-3 py-1.5 rounded-full border border-line">
+        <span class="material-symbols-outlined text-[16px] text-primary">inventory_2</span>
+        <span id="products-count">۸ محصول</span>
+    </div>
 </div>
-<div class="flex flex-wrap gap-2 w-full md:w-auto">
-<button class="bg-surface text-muted px-4 py-1.5 rounded-full font-label-md text-label-md hover:bg-surface-variant transition-colors whitespace-nowrap">همه</button>
-<button class="bg-primary text-white px-4 py-1.5 rounded-full font-label-md text-label-md whitespace-nowrap shadow-sm">صفحات روکش‌دار گچی</button>
-<button class="bg-surface text-muted px-4 py-1.5 rounded-full font-label-md text-label-md hover:bg-surface-variant transition-colors whitespace-nowrap">پروفیل‌ها</button>
-<button class="bg-surface text-muted px-4 py-1.5 rounded-full font-label-md text-label-md hover:bg-surface-variant transition-colors whitespace-nowrap">پنل‌های سیمانی</button>
-</div>
-</div>
+
 <!-- Product Grid -->
-<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter">
-<!-- Card 1 -->
-<div class="bg-white border border-line rounded-[16px] overflow-hidden group hover:border-primary transition-colors cursor-pointer flex flex-col h-full">
-<div class="bg-surface h-48 p-4 flex items-center justify-center relative">
-<img class="object-contain h-full w-full" data-alt="A clean, isolated studio photography shot of a galvanized steel structural profile (UH36-4000) used in dry construction, resting on a crisp #F5F8FA surface. The lighting is bright and technical, highlighting the metallic texture and precise manufacturing edges. The composition is highly symmetrical and professional, suitable for a B2B technical catalog." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB_sOzYb9UYMIZ5FRTX9we2eM1L9NUFMUguIknXglc1GqQ3gQvkp0f6erf6mwKWNNqRGFjtRSuGTR45yMaDGPZv_nMm_t-uhAZAhn_j0ikvUik_X4XDFjPNIzH7p8_P_a7KZde4vl0KCxFdoK9fJdD7iiTUEJzkL3nl79a4FXQ88I4hJGNphRCRxFm_USjuFkxEcoU7N6VHAn6JbB3JH3JB2piY57pkTBapnqXdGTzF2kiXn2cQ3vSt-A"/>
-<div class="absolute top-3 right-3">
-<span class="bg-white/80 backdrop-blur-sm text-ink px-2 py-1 rounded font-caption text-caption border border-line">پروفیل</span>
+<div id="products-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter">
+    <!-- Rendered dynamically -->
 </div>
-</div>
-<div class="p-stack-md flex-grow flex flex-col justify-between border-t border-line">
-<div>
-<h3 class="font-headline-h2 text-headline-h2 text-ink mb-2">پروفیل UH36-4000</h3>
-<p class="font-body-md text-body-md text-muted line-clamp-2">سازه های فولادی گالوانیزه سبک جهت زیرسازی سیستم های درای وال.</p>
-</div>
-<div class="mt-stack-md pt-stack-sm border-t border-line border-dashed flex justify-between items-center">
-<span class="font-label-md text-label-md text-primary font-Inter">UH36</span>
-<span class="material-symbols-outlined text-primary group-hover:translate-x-1 transition-transform rtl:-scale-x-100">arrow_forward</span>
-</div>
-</div>
-</div>
-<!-- Card 2 -->
-<div class="bg-white border border-brand border-primary rounded-[16px] overflow-hidden group cursor-pointer flex flex-col h-full relative ring-1 ring-primary">
-<div class="absolute top-0 right-0 w-2 h-full bg-primary"></div>
-<div class="bg-surface h-48 p-4 flex items-center justify-center relative">
-<img class="object-contain h-full w-full" data-alt="A detailed, high-resolution product shot of a 'Cleaneo' acoustic plasterboard panel. The panel features precisely drilled circular perforations in a geometric pattern. It rests on a sterile #F5F8FA background under bright, even studio lighting that emphasizes the clean white finish and the depth of the acoustic holes. Technical aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB9K5gb56z5Z9jiwkLCdMa2yEt4dwe4GuDebA5baGp3NyWFmN-yyRKMwXk_DI7UNewh-9Z_AM-AljCbH3Vb0nfHlbsMWT-GCbxcb8yZZGF4z_SnPi5oc4IA6m2YqRWqxKuWOG1t2TOfMGhwXjfuq8_uB2NjinM-GT_gxTKO0hAdQD4r0iJWrwbVpd9uPBMb-JIHNOfvVzSmDeKJDQd5omk3JRH9sMajxrJWROc5TwNKtb1ltm7StbCbpw"/>
-<div class="absolute top-3 right-3">
-<span class="bg-white/80 backdrop-blur-sm text-ink px-2 py-1 rounded font-caption text-caption border border-line">پنل گچی</span>
-</div>
-</div>
-<div class="p-stack-md flex-grow flex flex-col justify-between border-t border-line">
-<div>
-<h3 class="font-headline-h2 text-headline-h2 text-ink mb-2">پنل Cleaneo</h3>
-<p class="font-body-md text-body-md text-muted line-clamp-2">پنل‌های آکوستیک گچی با قابلیت جذب صدا و تصفیه هوای محیط داخلی.</p>
-</div>
-<div class="mt-stack-md pt-stack-sm border-t border-line border-dashed flex justify-between items-center">
-<span class="font-label-md text-label-md text-primary font-Inter">Acoustic</span>
-<span class="material-symbols-outlined text-primary group-hover:translate-x-1 transition-transform rtl:-scale-x-100">arrow_forward</span>
-</div>
-</div>
-</div>
-<!-- Card 3 -->
-<div class="bg-white border border-line rounded-[16px] overflow-hidden group hover:border-primary transition-colors cursor-pointer flex flex-col h-full">
-<div class="bg-surface h-48 p-4 flex items-center justify-center relative">
-<img class="object-contain h-full w-full" data-alt="A macro studio photograph of an 'Aqua Panel M' cement board. The texture of the rugged, durable grey cement is highlighted by stark, angular lighting. The board is positioned diagonally on a minimalist #F5F8FA surface, conveying strength, water resistance, and structural integrity suitable for exterior construction." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBdOQi86yv9ub8JvNqQpX67oY3XVU_d6FTrv9TbOGPHMP_oTkrLL6nbBU2mcrPN_XW9PQa10fcxJgnUok_2vlAWM2cDnZC4rN9hXLCVFZ6W-zMnFnabKK02YJkzldcpxqtkelo67G7SfQPPi5LcuRXPOlpj8XaAXcEbzj3XTTb7uB0KIg_dQ1eguIg3shZ2tHGltLtr44ZpSHv_LPuqWOpRB3B_gFNhXrBPe-8gNDz8K0qFMn4BZuQWpw"/>
-<div class="absolute top-3 right-3">
-<span class="bg-white/80 backdrop-blur-sm text-ink px-2 py-1 rounded font-caption text-caption border border-line">پنل سیمانی</span>
-</div>
-</div>
-<div class="p-stack-md flex-grow flex flex-col justify-between border-t border-line">
-<div>
-<h3 class="font-headline-h2 text-headline-h2 text-ink mb-2">آکوا پنل M</h3>
-<p class="font-body-md text-body-md text-muted line-clamp-2">پنل مسلح سیمانی مقاوم در برابر رطوبت، مناسب برای فضاهای مرطوب و نما.</p>
-</div>
-<div class="mt-stack-md pt-stack-sm border-t border-line border-dashed flex justify-between items-center">
-<span class="font-label-md text-label-md text-primary font-Inter">Aqua M</span>
-<span class="material-symbols-outlined text-primary group-hover:translate-x-1 transition-transform rtl:-scale-x-100">arrow_forward</span>
-</div>
-</div>
-</div>
+
+<!-- Empty State Message -->
+<div id="empty-state" class="hidden text-center py-16 bg-white border border-line rounded-2xl p-8">
+    <div class="w-16 h-16 bg-surface-container rounded-full flex items-center justify-center mx-auto mb-4 text-muted">
+        <span class="material-symbols-outlined text-3xl">search_off</span>
+    </div>
+    <h3 class="text-headline-h2 font-headline-h2 text-ink mb-2">محصولی یافت نشد</h3>
+    <p class="text-muted text-body-md max-w-md mx-auto mb-6">هیچ محصولی با معیارهای جستجوی شما مطابقت ندارد. لطفاً عبارت جستجو یا دسته‌بندی را تغییر دهید.</p>
+    <button id="reset-filters-btn" class="bg-primary hover:bg-surface-tint text-white px-6 py-2 rounded-full font-label-md text-sm transition-colors inline-flex items-center gap-2">
+        <span class="material-symbols-outlined text-[18px]">refresh</span>
+        مشاهده تمام محصولات
+    </button>
 </div>
 
     </main>
@@ -407,6 +372,114 @@
         }
     }
 </script>
+<script src="/products-data.js"></script>
+<script>
+    // Product catalog rendering & filtering
+    document.addEventListener('DOMContentLoaded', () => {
+        const products = window.PRODUCTS_DATA || [];
+        const grid = document.getElementById('products-grid');
+        const emptyState = document.getElementById('empty-state');
+        const searchInput = document.getElementById('product-search');
+        const countBadge = document.getElementById('products-count');
+        const filterBtns = document.querySelectorAll('#category-filters .filter-btn');
+        const resetBtn = document.getElementById('reset-filters-btn');
 
+        let currentCategory = 'all';
+        let searchQuery = '';
+
+        function toPersianDigits(n) {
+            return n.toString().replace(/\d/g, d => '۰۱۲۳۴۵۶۷۸۹'[d]);
+        }
+
+        function renderProducts() {
+            if (!grid) return;
+
+            const filtered = products.filter(p => {
+                const matchesCategory = (currentCategory === 'all') || (p.category === currentCategory);
+                const query = searchQuery.trim().toLowerCase();
+                const matchesSearch = !query || 
+                    p.title.toLowerCase().includes(query) ||
+                    p.shortDesc.toLowerCase().includes(query) ||
+                    p.badge.toLowerCase().includes(query) ||
+                    (p.tags && p.tags.some(t => t.toLowerCase().includes(query)));
+                
+                return matchesCategory && matchesSearch;
+            });
+
+            if (countBadge) {
+                countBadge.textContent = `${toPersianDigits(filtered.length)} محصول`;
+            }
+
+            if (filtered.length === 0) {
+                grid.innerHTML = '';
+                emptyState.classList.remove('hidden');
+                return;
+            }
+
+            emptyState.classList.add('hidden');
+            grid.innerHTML = filtered.map(p => `
+                <div class="bg-white border border-line rounded-[16px] overflow-hidden group hover:border-primary hover:shadow-lg transition-all duration-300 flex flex-col h-full cursor-pointer" onclick="window.location.href='product-details.html?id=${encodeURIComponent(p.id)}'">
+                    <div class="bg-surface h-52 p-4 flex items-center justify-center relative overflow-hidden">
+                        <img class="object-contain h-full w-full group-hover:scale-105 transition-transform duration-500" src="${p.image}" alt="${p.title}" loading="lazy"/>
+                        <div class="absolute top-3 right-3 flex items-center gap-1.5">
+                            <span class="bg-white/90 backdrop-blur-sm text-ink px-2.5 py-1 rounded font-caption text-caption border border-line shadow-sm">${p.categoryLabel}</span>
+                        </div>
+                        <div class="absolute top-3 left-3">
+                            <span class="bg-primary/10 text-primary font-inter font-bold px-2.5 py-0.5 rounded text-xs border border-primary/20">${p.badge}</span>
+                        </div>
+                    </div>
+                    <div class="p-stack-md flex-grow flex flex-col justify-between border-t border-line">
+                        <div>
+                            <h3 class="font-headline-h2 text-headline-h2 text-ink mb-2 group-hover:text-primary transition-colors">${p.title}</h3>
+                            <p class="font-body-md text-body-md text-muted line-clamp-2 leading-relaxed mb-3">${p.shortDesc}</p>
+                            <div class="flex flex-wrap gap-1.5 mb-3">
+                                ${(p.tags || []).slice(0, 3).map(t => `<span class="bg-surface text-muted text-caption px-2 py-0.5 rounded border border-line/60">${t}</span>`).join('')}
+                            </div>
+                        </div>
+                        <div class="pt-stack-sm border-t border-line border-dashed flex justify-between items-center text-primary font-label-md text-label-md">
+                            <span>مشخصات فنی و دیتاشیت</span>
+                            <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform rtl:-scale-x-100 text-[20px]">arrow_forward</span>
+                        </div>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        // Filter button clicks
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                filterBtns.forEach(b => {
+                    b.classList.remove('bg-primary', 'text-white', 'shadow-sm', 'active');
+                    b.classList.add('bg-surface', 'text-muted');
+                });
+                btn.classList.remove('bg-surface', 'text-muted');
+                btn.classList.add('bg-primary', 'text-white', 'shadow-sm', 'active');
+                currentCategory = btn.getAttribute('data-cat');
+                renderProducts();
+            });
+        });
+
+        // Search input
+        if (searchInput) {
+            searchInput.addEventListener('input', (e) => {
+                searchQuery = e.target.value;
+                renderProducts();
+            });
+        }
+
+        // Reset filter button
+        if (resetBtn) {
+            resetBtn.addEventListener('click', () => {
+                if (searchInput) searchInput.value = '';
+                searchQuery = '';
+                const allBtn = document.querySelector('#category-filters [data-cat="all"]');
+                if (allBtn) allBtn.click();
+            });
+        }
+
+        // Initial render
+        renderProducts();
+    });
+</script>
 </body>
 </html>
